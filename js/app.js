@@ -4,13 +4,14 @@ while (counter <= 10) {
   counter += 1;
 }
 
-for (let a = 2; a <= 20; a = a + 1) {
+for (let a = 1; a <= 20; a = a + 1) {
   if (a % 2 === 0) {
-    console.log(a);
+    continue;
   }
+  console.log(a);
 }
 
-for (let b = 1; b < 71; b += 1) {
+for (let b = 1; b < 71; b++) {
   if (b % 7 !== 0) {
     continue;
   }
